@@ -6,6 +6,20 @@
 
 ## World of Warcraft Forever released 2026-12-5
 
+
+## 연금술
+- 마법초 꽃잎 x 77
+- 야생 철쭉 x 74
+- 찔레가시 x 61
+- 황금가시 x62
+- 뱀뿌리 x25
+- 태양풀 x22
+- 날카로은 발톱 x47
+- 큰 송곳니 x45
+- 멀록 눈알 x 20
+
+[연금술1-300](https://metabot.gg/ko_KR/wow-forever/professions/alchemy)
+
 ## 재봉술 구간별 세부 제작 루트 (100 → 140)
 
 
