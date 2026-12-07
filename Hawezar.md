@@ -6,6 +6,18 @@
 
 ## World of Warcraft Forever released 2026-12-5
 
+## Forever 지역별 퀘스트및 보상 [와우헤드](https://www.wowhead.com/forever/ko/quests/eastern-kingdoms/elwynn-forest)
+
+- 엘윈숲 
+    - *희귀서적* 지팡이
+    - *들창코* 가슴(천)
+- 모단 호수
+    - *파도 속 은빛* 손목(천)
+    - *더러운 손* 주문 방패    
+
+- [주술사 추천 전문 기술](https://wowf.io/ko/leveling/shaman/restoration)
+    - 가죽세공 *신비한 일반/고급 방어구 키트* 주문력+2 방어도 +16
+
 
 ## 연금술
 - 마법초 꽃잎 x 77
