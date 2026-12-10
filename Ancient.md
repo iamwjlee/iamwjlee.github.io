@@ -4,6 +4,10 @@
 ![위치](./res/poe2/witch.png)
 
 ## POE2 1.0   정식 출시일 2026년 12월 12일 
+- League: Conquerors of Wraeclast(레이클라스트의 정복자들)
+- DueList: The Knight(나이트),Master-at-Arms
+- Shadow: Ascendancy Assassin(암살자)/Infiltrator(침입자)
+
 ## POE2 0.5.5 이벤트 리그 2026년 9월 5일(토요일) 
 ## POE2 0.5.0 시즌5 2026년 5월 30일 고대의 귀환 
 ## POE2 0.4.0 2025년 12월 13일 새시즌 시즌4
