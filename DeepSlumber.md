@@ -431,6 +431,38 @@ graph BT;
 	- 실제입력시 1003이면 Setup.Adj=3
     - 실제입력시 900이면 Setup..Adj=-100
 
+## JPOS3000+QPos(큐맨텍) 충전후 커맨드 스퀀스
+- -> AQ 허가요청
+- <- AP 허가
+- -> ACK
+---
+- -> PP
+- <- ACK 
+- -> PP
+- <- ACK 
+---
+- -> LK
+- -> LK
+- -> LK
+- <- ACK
+---
+- <- ENQ
+- -> ACK
+- <- ENQ
+- -> ACK
+---
+- <- TQ  트랜젝션 요청
+- -> ACK
+- -> TR  판매데이터 전송
+- <- ACK
+- <- CQ   누적 요청
+- -> ACK
+- -> CT   누적값
+- <- ACK
+---
+- <- ENQ
+- -> ACK
+
 
 
 ## JPOS3000 485 Block 
