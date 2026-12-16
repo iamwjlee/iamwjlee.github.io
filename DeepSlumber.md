@@ -329,7 +329,7 @@ xcopy mainU.exe "\\odt01\Aryastark\release" /y
 비밀번호 <input type="password"  name="password" />
 제출 <input type="submit" value="제출"/> -->
 
-## JPOS4000 [PCB Board]((./res/jpos4000board.png))
+## JPOS4000 [PCB Board](./res/jpos4000board.png)
 
 ## JPOS4000_User_Board Review
 
