@@ -436,32 +436,32 @@ graph BT;
 - <-- AP 허가
 - --> ACK
 - ...
-- -> PP
-- <- ACK 
-- -> PP
-- <- ACK 
+- --> PP
+- <-- ACK 
+- --> PP
+- <-- ACK 
 - ...
-- -> LK
-- -> LK
-- -> LK
-- <- ACK
+- --> LK
+- --> LK
+- --> LK
+- <-- ACK
 - ...
-- <- ENQ
-- -> ACK
-- <- ENQ
-- -> ACK
+- <-- ENQ
+- --> ACK
+- <-- ENQ
+- --> ACK
 - ...
-- <- TQ  트랜젝션 요청
-- -> ACK
-- -> TR  판매데이터 전송
-- <- ACK
-- <- CQ   누적 요청
-- -> ACK
-- -> CT   누적값
-- <- ACK
+- <-- TQ  트랜젝션 요청
+- --> ACK
+- --> TR  판매데이터 전송
+- <-- ACK
+- <-- CQ   누적 요청
+- --> ACK
+- --> CT   누적값
+- <-- ACK
 - ...
-- <- ENQ
-- -> ACK
+- <-- ENQ
+- --> ACK
 
 
 
