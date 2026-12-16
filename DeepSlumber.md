@@ -431,7 +431,7 @@ graph BT;
 	- 실제입력시 1003이면 Setup.Adj=3
     - 실제입력시 900이면 Setup..Adj=-100
 
-## JPOS3000/4000+QPos(큐맨텍) 충전후 커맨드 스퀀스
+## JPOS3000/4000(SKPOS Mode)+QPos(큐맨텍) 충전후 
 - -> AQ 허가요청
 - <- AP 허가
 - -> ACK
