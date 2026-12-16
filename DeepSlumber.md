@@ -432,9 +432,9 @@ graph BT;
     - 실제입력시 900이면 Setup..Adj=-100
 
 ## JPOS3000/4000(SKPOS Mode)+QPos(큐맨텍) 충전후 
-- -> AQ 허가요청
-- <- AP 허가
-- -> ACK
+- --> AQ 허가요청
+- <-- AP 허가
+- --> ACK
 - ...
 - -> PP
 - <- ACK 
