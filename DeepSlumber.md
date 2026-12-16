@@ -374,7 +374,7 @@ xcopy mainU.exe "\\odt01\Aryastark\release" /y
 > 참고: 향후에 카드리더기사용을 위한 UART 포트및 커넥터 리뷰해야!
 
 
-## JPOS4000 Block diagram
+## JPOS4000 Block Diagram
 ```mermaid
 graph BT;
     DIS["Dispenser Mainboard<br/>SAM70"] <--> |nc| BUF["Interfaceboard not required"]
