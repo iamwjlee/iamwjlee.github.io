@@ -440,17 +440,17 @@ graph BT;
 - <- ACK 
 - -> PP
 - <- ACK 
----
+- ...
 - -> LK
 - -> LK
 - -> LK
 - <- ACK
----
+- ...
 - <- ENQ
 - -> ACK
 - <- ENQ
 - -> ACK
----
+- ...
 - <- TQ  트랜젝션 요청
 - -> ACK
 - -> TR  판매데이터 전송
@@ -459,7 +459,7 @@ graph BT;
 - -> ACK
 - -> CT   누적값
 - <- ACK
----
+- ...
 - <- ENQ
 - -> ACK
 
